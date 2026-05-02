@@ -1,0 +1,6 @@
+{
+  "domain": "hackerrank",
+  "url": "https://support.hackerrank.com/articles/9355761217-i-made-changes-to-test-settings.-when-will-it-take-effect-for-candidates%3F",
+  "title": "When I edit a live test, when will the edits take effect for the candidates?",
+  "content": "When I edit a live test, when will the edits take effect for the candidates? Last updated 1 year ago Edits made to a live test Experience for candidates in a live test session Test password change Affects only when a candidate has to re-login. Time added or reduced Affects when a candidate reloads the page. Also reflects when the candidate re-logins (i.e. HackerRank test tab is not open when test changes are made). Question added/removed Changes won't affect candidates already in a test. Edits to sectional settings Changes will reflect on page reload. Edits to test Instructions Changes will reflect during page reload or re-login. Note: Candidates logging in after the edits went live will see all the changes made above."
+}

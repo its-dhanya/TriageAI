@@ -1,0 +1,6 @@
+{
+  "domain": "claude",
+  "url": "https://support.claude.com/en/articles/8241188-claude-is-producing-links-that-don-t-work-and-falsely-claiming-that-it-has-sent-emails-or-produced-external-documents-what-s-going-on",
+  "title": "Claude is producing links that don’t work and falsely claiming that it has sent emails or produced external documents. What’s going on?",
+  "content": "In an attempt to be a helpful assistant, Claude can sometimes hallucinate its capabilities. Even if it claims otherwise, Claude does not have access to other tools or software that are not explicitly integrated , including email, word processors, or file transfers. More information on hallucinations can be found here ."
+}

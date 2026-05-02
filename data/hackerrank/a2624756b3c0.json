@@ -1,0 +1,6 @@
+{
+  "domain": "hackerrank",
+  "url": "https://candidatesupport.hackerrank.com/articles/3310749702-browser-recommendations-for-hackerrank-tests",
+  "title": "Browser Recommendations for HackerRank Tests",
+  "content": "Browser Recommendations for HackerRank Tests Last updated 5 months ago The table below lists the supported browsers for HackerRank Tests on Microsoft Windows and macOS operating systems. Browser HackerRank Tests Compatibility Google Chrome Fully supported Mozilla Firefox Fully supported Edge Fully supported Note: The Brave browser is not supported. Use one of the supported browsers listed above to avoid issues. If your browser is outdated, HackerRank displays an error message and prompts you to update it. To continue: Click View Supported Browsers in the error message to check compatibility. Follow the steps in the confirmation dialog to update your browser. Click Got it to continue. Note: You can also use the following resources to update your browser: Update Chrome browser Update Firefox browser Update Edge browser"
+}

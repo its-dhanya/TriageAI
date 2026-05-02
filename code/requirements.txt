@@ -1,0 +1,21 @@
+# Multi-Domain Support Triage Agent
+# Install: pip install -r code/requirements.txt
+#
+# LLM backend: Ollama (local, free, no API key)
+#   Install Ollama: https://ollama.com/download
+#   Pull model:     ollama pull llama3
+#   Start server:   ollama serve
+
+# Retrieval
+scikit-learn
+sentence-transformers
+numpy
+
+# Web scraping (corpus builder)
+requests
+beautifulsoup4
+lxml
+
+# Utilities
+tqdm
+python-dotenv

@@ -1,0 +1,6 @@
+{
+  "domain": "hackerrank",
+  "url": "https://support.hackerrank.com/articles/2342466364-rescheduling-an-interview",
+  "title": "Reschedule an Interview",
+  "content": "Reschedule an Interview Last updated 7 months ago You can reschedule an interview to a different time. When you reschedule, HackerRank automatically sends email notifications to the candidate and interviewers with the updated time. Prerequisites You must have created and scheduled an interview that has not yet been conducted. Rescheduling an Interview To reschedule an interview: Log in to your HackerRank for Work account using your credentials. Go to the Interviews > Interview List . The page displays a list of all interviews you have created. Click the interview you want to reschedule. The I nterview Details panel appears. Click Invite Participants . Update the following fields: Date: Choose the new interview date. Time: Choose the new interview time. Interview Duration (Optional): Set the duration of the interview. Time zone (Optional) : Choose the time zone for the interview. Email Notes (Optional) : Enter additional details about the schedule change, if necessary. This field is visible only to the interviewer. Click Save and Send Email . All participants receive an email notification with the updated schedule."
+}

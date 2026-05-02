@@ -1,0 +1,6 @@
+{
+  "domain": "hackerrank",
+  "url": "https://candidatesupport.hackerrank.com/articles/2200226909",
+  "title": "Supported Programming Languages",
+  "content": "Supported Programming Languages Last updated 4 months ago HackerRank supports more than 60 programming languages. The coding environment in HackerRank tests and interviews applies predefined time and memory limits for each language to promote efficient and consistent coding practices. Note: You can view the supported programming languages, versions, and time and memory limits for each language in the 📄 Execution Environment article. In the HackerRank test interface, click Execution Environment at the bottom left corner to view this information. Permitted languages for candidates Hiring companies can restrict the programming languages available in a test. You can submit your solution only in permitted languages. For example, a question may allow only C, C++14, Java 21, and Python 3 in the coding editor. Note: Contact your recruiter to request access to additional programming languages for your test."
+}

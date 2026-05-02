@@ -1,0 +1,6 @@
+{
+  "domain": "hackerrank",
+  "url": "https://support.hackerrank.com/articles/7922341412-upgrading-custom-project-questions",
+  "title": "Upgrading Custom Project Questions",
+  "content": "Upgrading Custom Project Questions Last updated 1 year ago HackerRank continuously updates project stacks to ensure library questions remain compatible with the latest technology. If you have created custom questions using an older stack, these questions will be flagged by HackerRank, indicating an upgrade is available. It is recommended that you upgrade the flagged questions to maintain a seamless test experience for the candidates. Note: You will notice this flag only when an older version of the question is present in one of your tests. Steps: Click on the green arrow icon to upgrade the question flagged in a test. On the following popup, review the details and click on Upgrade . In the next step, validate the by clicking on Validate & Upgrade. If the validation fails, refer to the validation, identify the reasons provided, and update the project accordingly."
+}

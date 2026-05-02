@@ -1,0 +1,6 @@
+{
+  "domain": "claude",
+  "url": "https://support.claude.com/en/articles/8664678-how-can-i-change-the-model-version-that-i-m-chatting-with",
+  "title": "How can I change the model version that I’m chatting with?",
+  "content": "Use the model selector to switch between available models: Start chatting with Claude or open an existing chat. The selected model will appear next to the send button. To change it, click on the model name and choose which Claude model you’d like to chat with instead. Click \"More models\" to view additional options. If you’ve previously messaged Claude in an existing chat, switching Claude’s model will open a new chat. Related Articles Get started with Claude Using extended thinking Using incognito chats Custom visuals in chat and Cowork Models, usage, and limits in Claude Code"
+}
